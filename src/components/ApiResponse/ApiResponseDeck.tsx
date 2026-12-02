@@ -34,6 +34,7 @@ function ParsedVehicleDeck({
           ref={deckRef}
           active={stream.active}
           pr-string={vehicle.prString}
+          layout="mobile"
           multisession-disconnect={VIEWER_CONFIG.multisessionDisconnect}
           hide-consumption-data={VIEWER_CONFIG.hideConsumptionData}
           ave-message-timeout={VIEWER_CONFIG.aveMessageTimeout}

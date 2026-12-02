@@ -19,10 +19,10 @@ const BASE_VIEWER_CONFIG = {
     environments: true,
     zoom: true,
     fullscreen: true,
-    animations: true,
-    trunkAnimations: true,
+    animations: false,
+    trunkAnimations: false,
     lightAnimations: true,
-    animationSpots: true,
+    animationSpots: true, // set to false in PB
     cameraFlight: true,
     showroomPro: true,
     close: false,

@@ -28,6 +28,7 @@ type DeckAttributes = HTMLAttributes<HTMLElement> & {
   "streaming-stage"?: string;
   market?: string;
   "content-lang"?: string;
+  layout?: "mobile" | "desktop";
 };
 
 // Let TypeScript check the AVP custom element in JSX.
